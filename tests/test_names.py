@@ -37,3 +37,14 @@ def test_tidy_name_leaves_unusual_mac_lines_alone():
 def test_product_type():
     assert product_type("iPad Mini \\ 10 \\ 11") == "iPad"
     assert product_type("Xiaomi") is None
+
+
+def test_supplier_macbook_format_is_tidied():
+    assert tidy_name("MacBook Neo \\ Air", "MacBook MDH74 Air 13 Silver (M5, 16GB, 512GB) 2026") == \
+        "MacBook Air 13 Silver M5 16/512 (MDH74)"
+    assert tidy_name("MacBook Neo \\ Air", "MacBook Air 13 Midnight (M4, 16GB, 1TB) Z1CY000YL 🇮🇳") == \
+        "MacBook Air 13 Midnight M4 16/1TB (Z1CY000YL) 🇮🇳"
+
+
+def test_samsung_watch_is_not_apple_watch():
+    assert tidy_name("Samsung Galaxy Watch", "Galaxy Watch 8 44mm Silver") == "Galaxy Watch 8 44mm Silver"

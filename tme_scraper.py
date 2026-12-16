@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import logging
 from dataclasses import dataclass
+from datetime import datetime
 
 import aiohttp
 from bs4 import BeautifulSoup
@@ -28,10 +29,30 @@ class ChannelMessage:
 
     message_id: int
     text: str
+    # Время публикации; у отредактированного поста — всё равно исходное.
+    posted_at: datetime | None = None
+    # Пост правили после публикации: так поставщики ведут «живой» прайс.
+    edited: bool = False
 
 
 class ChannelFetchError(RuntimeError):
     """Не удалось прочитать страницу канала."""
+
+
+def _posted_at(node) -> datetime | None:
+    time_node = node.find("time")
+    raw = time_node.get("datetime") if time_node else None
+    if not raw:
+        return None
+    try:
+        return datetime.fromisoformat(raw)
+    except ValueError:
+        return None
+
+
+def _is_edited(node) -> bool:
+    meta = node.find("span", class_="tgme_widget_message_meta")
+    return meta is not None and "edited" in meta.get_text()
 
 
 def parse_page(html_text: str) -> list[ChannelMessage]:
@@ -53,7 +74,12 @@ def parse_page(html_text: str) -> list[ChannelMessage]:
             continue
         for br in text_node.find_all("br"):
             br.replace_with("\n")
-        messages.append(ChannelMessage(message_id=message_id, text=text_node.get_text()))
+        messages.append(ChannelMessage(
+            message_id=message_id,
+            text=text_node.get_text(),
+            posted_at=_posted_at(node),
+            edited=_is_edited(node),
+        ))
 
     return messages
 

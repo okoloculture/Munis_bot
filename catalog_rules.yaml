@@ -1,0 +1,59 @@
+# По каким признакам строка прайса поставщика попадает в категорию канала.
+#
+# Правила проверяются сверху вниз, срабатывает первое подошедшее, поэтому
+# частные модели стоят выше общих: «17 Pro Max» выше «17 Pro», «iPad Air» выше «iPad».
+# Строки, не подошедшие ни к одному правилу (пылесосы, косилки, аксессуары),
+# в каналы не попадают.
+#
+#   category — название категории, как в списке categories конфига канала
+#   match    — регулярное выражение по названию позиции (без флажка и цены),
+#              регистр не важен
+#   strip    — что отрезать в начале названия, чтобы у всех поставщиков
+#              оно выглядело одинаково («iPhone 17 …» -> «17 …»)
+#   prefix   — что дописать в начало, если этого там нет («S26 …» -> «Galaxy S26 …»)
+#
+# iPhone берём только со строкой памяти «256GB»: иначе ловятся строки вроде
+# «+12 месяцев гарантии — 7 000».
+# Телефоны Android берём только со строкой памяти «8/256»: так в категорию
+# не попадают пылесосы, браслеты и прочая техника тех же брендов.
+
+- {category: "iPhone 18 Pro Max", match: '^(?:apple\s+)?(?:iphone\s*)?18\s*pro\s*max\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 18 Pro", match: '^(?:apple\s+)?(?:iphone\s*)?18\s*pro\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 17 Pro Max", match: '^(?:apple\s+)?(?:iphone\s*)?17\s*pro\s*max\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 17 Pro", match: '^(?:apple\s+)?(?:iphone\s*)?17\s*pro\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 17 Air", match: '^(?:apple\s+)?(?:iphone\s*)?17\s*air\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 17e \\ 17", match: '^(?:apple\s+)?(?:iphone\s*)?17e?\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 16 Pro Max", match: '^(?:apple\s+)?(?:iphone\s*)?16\s*pro\s*max\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 16 Pro", match: '^(?:apple\s+)?(?:iphone\s*)?16\s*pro\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 16 Plus", match: '^(?:apple\s+)?(?:iphone\s*)?16\s*plus\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 16e \\ 16", match: '^(?:apple\s+)?(?:iphone\s*)?16e?\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 15", match: '^(?:apple\s+)?(?:iphone\s*)?15\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 14", match: '^(?:apple\s+)?(?:iphone\s*)?14\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 13", match: '^(?:apple\s+)?(?:iphone\s*)?13\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+- {category: "iPhone 11 \\ 12", match: '^(?:apple\s+)?(?:iphone\s*)?1[12]\b(?=.*\d\s*(?:gb|tb|гб|тб)\b)', strip: '^(?:apple\s+)?iphone\s*'}
+
+# Galaxy Watch Ultra у части поставщиков записан без «Galaxy»; у Apple Ultra — 49 мм.
+- {category: "Samsung", match: '^(?:galaxy\s+)?watch\s*ultra\s*\d?\s*47\s*mm', prefix: "Galaxy "}
+- {category: "Ultra Watch", match: '^(?:apple\s+)?watch\s*ultra\b', strip: '^apple\s+'}
+- {category: "Watch SE \\ S10 \\ S11 \\ S12", match: '^(?:apple\s+)?watch\s*(?:se|s\d{1,2})\b', strip: '^apple\s+'}
+# Отдельные наушники («Левое ухо») и кейсы — запчасти, в прайс не идут.
+- {category: "AirPods", match: '^(?:apple\s+)?airpods\b(?!.*(?:ухо|кейс))', strip: '^apple\s+'}
+
+- {category: "iPad Air", match: '^(?:apple\s+)?ipad\s*air\b', strip: '^apple\s+'}
+- {category: "iPad Pro", match: '^(?:apple\s+)?ipad\s*pro\b', strip: '^apple\s+'}
+- {category: "iPad Mini \\ 10 \\ 11", match: '^(?:apple\s+)?ipad\b', strip: '^apple\s+'}
+
+# Макбуки: «MacBook MHWT4 Pro 14 …» у одних, «Pro 14 M5 Pro Max (…)» и «Air 13 …» у других.
+# Обязателен чип (M5, A18): так отсекаются чехлы и прочие аксессуары.
+- {category: "MacBook Pro", match: '(?:^(?:apple\s+)?macbook\s+(?:\S+\s+){0,2}pro\b|^(?:[mz]\w{4,8}\s+)?pro\s*1[46]\b)(?=.*\bm\d)', strip: '^apple\s+', prefix: "MacBook "}
+- {category: "MacBook Neo \\ Air", match: '(?:^(?:apple\s+)?macbook\s+(?:\S+\s+){0,2}(?:neo|air)\b|^(?:[mz]\w{4,8}\s+)?(?:neo|air)\s*1[35]\b)(?=.*\b(?:m\d|a1\d)\b)', strip: '^apple\s+', prefix: "MacBook "}
+
+- {category: "Google", match: '^(?:google\s+)?pixel\b(?!.*\b(?:watch|buds)\b)', prefix: "Google "}
+- {category: "Samsung", match: '^(?:samsung\s+)?(?:galaxy\s+)?(?:s\d{2}|a\d{2}|m\d{2}|z\s*(?:fold|flip)|tab\b)|^(?:samsung\s+)?galaxy\s+(?:watch|buds|ring)(?!.*(?:ухо|кейс))', strip: '^samsung\s+', prefix: "Galaxy "}
+- {category: "Honor", match: '^honor\b(?=.*\d{1,2}/\d)'}
+- {category: "Huawei", match: '^(?:huawei\s+)?(?:pura|mate\s*\d|mate\s*x|nova)\b(?=.*\d{1,2}/\d)', prefix: "Huawei "}
+- {category: "OnePlus", match: '^one\s*plus\b(?=.*\d{1,2}/\d)'}
+- {category: "Realme", match: '^realme\b(?=.*\d{1,2}/\d)'}
+# «Note 17 Pro» у одних поставщиков и «Redmi Note 17 Pro» у других — одна модель.
+- {category: "Xiaomi", match: '^note\s*\d+(?!.*\bpad\b)(?=.*\d{1,2}/\d)', prefix: "Redmi "}
+- {category: "Xiaomi", match: '^(?:xiaomi\b|redmi\b|poco\b|note\s*\d)(?!.*\bpad\b)(?=.*\d{1,2}/\d)'}

@@ -1,5 +1,8 @@
-# Канал ima на общем движке. Источник тот же, что у MUNIS.
-source_channel: opt_uniseil
+# Канал ima на общем движке. Поставщики те же, что у MUNIS (см. config.yaml).
+suppliers:
+  - dmprlce
+  - BigSaleApple
+  - LikemobGorb
 
 # В канале ima работает свой бот @IStoreImaBot
 bot_token_env: BOT_TOKEN_IMA

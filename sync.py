@@ -19,7 +19,8 @@ from renderer import TELEGRAM_MAX_LEN, build_messages, count_price_lines
 from rich_renderer import build_rich_messages
 from splitter import apply_splits
 from state import CategorySlot, State, save_state
-from tme_scraper import fetch_messages
+from suppliers import merge_suppliers
+from tme_scraper import ChannelFetchError, fetch_messages
 
 log = logging.getLogger(__name__)
 
@@ -60,10 +61,35 @@ async def discover_slots(session: aiohttp.ClientSession, cfg: Config) -> dict[st
     }
 
 
+async def fetch_supplier_categories(
+    session: aiohttp.ClientSession, cfg: Config,
+) -> dict[str, Category]:
+    """Прочитать каналы поставщиков и свести их в каталог по самой низкой цене.
+
+    Недоступный поставщик пропускается: каталог собирается из остальных.
+    Если не прочитался ни один — каталога нет, публикация не трогается.
+    """
+    pages = {}
+    for supplier in cfg.suppliers:
+        try:
+            pages[supplier] = await fetch_messages(
+                session, supplier,
+                max_pages=cfg.max_scan_pages,
+                http_proxy=_http_proxy(cfg),
+            )
+        except ChannelFetchError as exc:
+            log.error("Поставщик @%s недоступен, свожу без него: %s", supplier, exc)
+    if not any(pages.values()):
+        return {}
+    return merge_suppliers(pages, cfg.rules, fresh_days=cfg.supplier_fresh_days)
+
+
 async def fetch_source_categories(
     session: aiohttp.ClientSession, cfg: Config,
 ) -> dict[str, Category]:
-    """Прочитать актуальный каталог канала-источника и разбить категории по сериям."""
+    """Прочитать актуальный каталог и разбить категории по сериям."""
+    if cfg.suppliers:
+        return apply_splits(await fetch_supplier_categories(session, cfg), cfg.splits)
     messages = await fetch_messages(
         session,
         cfg.source_channel,
@@ -633,7 +659,7 @@ async def sync_once(
     """Один цикл синхронизации всех запланированных категорий."""
     categories = await fetch_source_categories(session, cfg)
     if not categories:
-        log.error("В канале-источнике @%s не найдено ни одной категории", cfg.source_channel)
+        log.error("В источниках %s не найдено ни одной категории", cfg.source_label)
         return
 
     keys = planned_keys(cfg, state)

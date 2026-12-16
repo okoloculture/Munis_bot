@@ -21,8 +21,10 @@ from nav import (
 from renderer import DEFAULT_PRICE_FORMAT, PriceFormatError, validate_price_format
 from intro import IntroConfigError, IntroPost, parse_intro_posts
 from splitter import CategorySplit, SplitConfigError, parse_splits
+from catalog_rules import Rule, RulesError, load_rules
 
 DEFAULT_CONFIG_PATH = Path("config.yaml")
+DEFAULT_RULES_FILE = "catalog_rules.yaml"
 
 
 class ConfigError(ValueError):
@@ -80,6 +82,19 @@ class Config:
     intro_posts: tuple[IntroPost, ...] = ()
     # Категории опта, которые канал публикует сериями (см. splitter.py).
     splits: tuple[CategorySplit, ...] = ()
+    # Каналы поставщиков: по каждой позиции берётся самая низкая цена (см. suppliers.py).
+    # Если список задан, source_channel не читается.
+    suppliers: tuple[str, ...] = ()
+    # Правила раскладки позиций поставщиков по категориям (catalog_rules.yaml).
+    rules: tuple[Rule, ...] = ()
+    # Сколько дней верить неотредактированному посту поставщика (акции, новинки).
+    supplier_fresh_days: int = 3
+
+    @property
+    def source_label(self) -> str:
+        """Откуда берутся цены — для логов."""
+        names = self.suppliers or (self.source_channel,)
+        return ", ".join(f"@{name}" for name in names)
 
 
 def _require(raw: dict, key: str) -> str:
@@ -223,13 +238,25 @@ def load_config(path: Path = DEFAULT_CONFIG_PATH, *, require_token: bool = True)
     except (SplitConfigError, IntroConfigError) as exc:
         raise ConfigError(str(exc)) from exc
 
+    suppliers = tuple(name.lstrip("@") for name in _string_list(raw, "suppliers"))
+    rules: tuple[Rule, ...] = ()
+    if suppliers:
+        rules_path = Path(str(raw.get("catalog_rules") or DEFAULT_RULES_FILE))
+        try:
+            rules = load_rules(rules_path)
+        except RulesError as exc:
+            raise ConfigError(str(exc)) from exc
+        source_channel = ""
+    else:
+        source_channel = _require(raw, "source_channel").lstrip("@")
+
     message_format = raw.get("message_format", "text")
     if message_format not in ("text", "rich"):
         raise ConfigError("'message_format' должен быть 'text' или 'rich'")
 
     return Config(
         bot_token=token,
-        source_channel=_require(raw, "source_channel").lstrip("@"),
+        source_channel=source_channel,
         target_chat_id=target_chat_id.strip(),
         target_channel=target_channel.lstrip("@") if target_channel else None,
         tiers=parse_tiers(tiers_raw),
@@ -261,4 +288,7 @@ def load_config(path: Path = DEFAULT_CONFIG_PATH, *, require_token: bool = True)
         tidy_names=bool(raw.get("tidy_names", False)),
         intro_posts=intro_posts,
         splits=splits,
+        suppliers=suppliers,
+        rules=rules,
+        supplier_fresh_days=_positive_int(raw, "supplier_fresh_days", 3),
     )

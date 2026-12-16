@@ -1,5 +1,8 @@
-# Канал «Price» на общем движке. Источник и наценка — как у MUNIS_PRICE.
-source_channel: opt_uniseil
+# Канал «Price» на общем движке. Поставщики и наценка — как у MUNIS_PRICE.
+suppliers:
+  - dmprlce
+  - BigSaleApple
+  - LikemobGorb
 
 # Канал ведёт тот же бот, что и MUNIS (@redacher1bot), поэтому токен общий
 bot_token_env: BOT_TOKEN
