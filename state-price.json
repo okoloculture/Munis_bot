@@ -33,210 +33,210 @@
       "message_ids": [
         7
       ],
-      "hash": "5be6928c58ee63196927ac76890c3987"
+      "hash": "7b91ba653cfe4d60550b4a683540ca15"
     },
     "honor": {
       "title": "Honor",
       "message_ids": [
         8
       ],
-      "hash": "5cc9dfb236fceafea2717bfcc57901e5"
+      "hash": "64fbc05ac8576f98464353c3e7a42ab1"
     },
     "huawei": {
       "title": "Huawei",
       "message_ids": [
         9
       ],
-      "hash": "9d571ffa6d9f6ed086fc227b07f079ef"
+      "hash": "5e3f8be9c077ac6851b4158f49797acb"
     },
     "oneplus": {
       "title": "OnePlus",
       "message_ids": [
         10
       ],
-      "hash": "dcdaffeff57934cd512b62a5ee8317cd"
+      "hash": "9cc0415b28dff8a8358fd19009d4fe34"
     },
     "realme": {
       "title": "Realme",
       "message_ids": [
         11
       ],
-      "hash": "cae7787321d8f707900e59c43dfcb565"
+      "hash": "efdb8a191b7b517483ef34c96796e740"
     },
     "xiaomi": {
       "title": "Xiaomi",
       "message_ids": [
         12
       ],
-      "hash": "0a011f316797e40ec98ea115fea51b8a"
+      "hash": "fa13bda1c3a0626b6e401823da8c0ccc"
     },
     "samsung galaxy s": {
       "title": "Samsung Galaxy S",
       "message_ids": [
         13
       ],
-      "hash": "30740417ef388e94ac7662afdfbcf1a9"
+      "hash": "1fd6d3aff3539163185f6e807e7195bc"
     },
     "samsung galaxy a": {
       "title": "Samsung Galaxy A",
       "message_ids": [
         14
       ],
-      "hash": "4db0fef0846f83a23191748f83e93bca"
+      "hash": "39687155ae172ec29f52adbbc207808e"
     },
     "samsung galaxy z": {
       "title": "Samsung Galaxy Z",
       "message_ids": [
         15
       ],
-      "hash": "f73335dd841e6dcc044b60ec896527df"
+      "hash": "388966cdc612e82fecda329b610ea6ad"
     },
     "samsung galaxy tab": {
       "title": "Samsung Galaxy Tab",
       "message_ids": [
         16
       ],
-      "hash": "8727e628e69ded3737629217945ee2fa"
+      "hash": "f581882b36ec5dd40609242f2c5adac2"
     },
     "samsung galaxy watch": {
       "title": "Samsung Galaxy Watch",
       "message_ids": [
         17
       ],
-      "hash": "3bf652926801442e99c9b5b556f57d21"
+      "hash": "a37956d306136bf05bff6b5b338ddeaf"
     },
     "samsung galaxy buds": {
       "title": "Samsung Galaxy Buds",
       "message_ids": [
         18
       ],
-      "hash": "80eb9174e8781876758a442ebec95d00"
+      "hash": "7acc2cdcf4d1fbdb87f39fa13ae8144f"
     },
     "airpods": {
       "title": "AirPods",
       "message_ids": [
         19
       ],
-      "hash": "a220d15274fcc973d950b32e40b54b5d"
+      "hash": "0a8b5ca7f0c8b6c24c78fee7a29e86c5"
     },
     "watch se / s10 / s11 / s12": {
       "title": "Watch SE \\ S10 \\ S11 \\ S12",
       "message_ids": [
         20
       ],
-      "hash": "15c3f9f9ed41c646519fa962780a340f"
+      "hash": "c166f6a82c5fed6dbe6c68bedd5fc093"
     },
     "ultra watch": {
       "title": "Ultra Watch",
       "message_ids": [
         21
       ],
-      "hash": "e800aa1bfb3860f0e0fa0cf4bba0ec9d"
+      "hash": "3d89a3b92a2c423db3e578d452e238b6"
     },
     "iphone 16e / 16": {
       "title": "iPhone 16e \\ 16",
       "message_ids": [
         22
       ],
-      "hash": "76dd98c9dabe6da93c3d45c361a21cea"
+      "hash": "25403aa590c6a174dbccd8f14808f8bc"
     },
     "iphone 16 plus": {
       "title": "iPhone 16 Plus",
       "message_ids": [
         23
       ],
-      "hash": "ad379f4fc78754bad4ee8575a23a3344"
+      "hash": "a1168845786cc8d80b98b0e005a7d6d4"
     },
     "iphone 16 pro": {
       "title": "iPhone 16 Pro",
       "message_ids": [
         24
       ],
-      "hash": "09e79f3cf5a462df6c4807a3a5b49d54"
+      "hash": "6dfe144b11d96ea412a28a1a5d61ce76"
     },
     "iphone 16 pro max": {
       "title": "iPhone 16 Pro Max",
       "message_ids": [
         25
       ],
-      "hash": "587cc638ca9fa1d3c859b2c4e32b0abd"
+      "hash": "4cbb288f15d09d94124b7d9554f30d9e"
     },
     "iphone 17e / 17": {
       "title": "iPhone 17e \\ 17",
       "message_ids": [
         26
       ],
-      "hash": "488344dc22e769679f878496243fb34d"
+      "hash": "e6f41ac64bf8ed82cd6a2fc3d88388de"
     },
     "iphone 17 air": {
       "title": "iPhone 17 Air",
       "message_ids": [
         27
       ],
-      "hash": "826a74e5988c209a983d2883275d4966"
+      "hash": "065e342330ebfbc676017c53c8ce5ce5"
     },
     "iphone 17 pro": {
       "title": "iPhone 17 Pro",
       "message_ids": [
         28
       ],
-      "hash": "22bc2dfd35f1baf0f99b9356781f6fbd"
+      "hash": "289655a1ae52eb30da5b444cd99fa19d"
     },
     "iphone 17 pro max": {
       "title": "iPhone 17 Pro Max",
       "message_ids": [
         29
       ],
-      "hash": "491bb52bc2e4fcb994456dbf48a500f0"
+      "hash": "94d8e8d00f4f00a0d736a1b61a0f46e4"
     },
     "iphone 18 pro": {
       "title": "iPhone 18 Pro",
       "message_ids": [
         30
       ],
-      "hash": "8369d19adad67a5ee4d0860e3542629a"
+      "hash": "cc486567a1cdca2e93500c4e9571647f"
     },
     "iphone 18 pro max": {
       "title": "iPhone 18 Pro Max",
       "message_ids": [
         31
       ],
-      "hash": "dca02eb1257c28716c4696461815bbfc"
+      "hash": "9a0ff0f19996d73120973df3f02c5002"
     },
     "ipad air": {
       "title": "iPad Air",
       "message_ids": [
         32
       ],
-      "hash": "984ce81c06db577d6c8e1930e925b16a"
+      "hash": "d32bdd411a272cb0e8b079675bc45d59"
     },
     "ipad pro": {
       "title": "iPad Pro",
       "message_ids": [
         33
       ],
-      "hash": "6282e65ff2aab08605f6f4d020244335"
+      "hash": "a0df579ee43a19e801b77e5121357916"
     },
     "ipad mini / 10 / 11": {
       "title": "iPad Mini \\ 10 \\ 11",
       "message_ids": [
         35
       ],
-      "hash": "ab5570fef6b246c9fed6930be383d97d"
+      "hash": "84e247be2de4ab9c1be285dad3a1a892"
     },
     "macbook neo / air": {
       "title": "MacBook Neo \\ Air",
       "message_ids": [
         39
       ],
-      "hash": "90db8b1764ee1597af49040d74fa854c"
+      "hash": "3eabb0fd95217394aff87e346fe61501"
     },
     "macbook pro": {
       "title": "MacBook Pro",
       "message_ids": [
         40
       ],
-      "hash": "cba8a4ca2b48d0fd5b41298121f564e1"
+      "hash": "4b570c41276171c5fe17710f5141ec1f"
     }
   }
 }
