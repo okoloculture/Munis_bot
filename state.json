@@ -19,7 +19,7 @@
       "message_ids": [
         3
       ],
-      "hash": "1ae9bd4b95de92a5bc8d5c05e38a6472"
+      "hash": "26b2174cfd339e803d841dd3d1993c88"
     },
     "huawei": {
       "title": "Huawei",
@@ -27,7 +27,7 @@
         4,
         78
       ],
-      "hash": "217b2d1fa43049f1f4a0a6b15c645849"
+      "hash": "bcfacd254e173ab1278dbebb100f232c"
     },
     "oneplus": {
       "title": "OnePlus",
@@ -52,7 +52,7 @@
         10,
         11
       ],
-      "hash": "593399bfb64ec59fa88291a0fe4d9136"
+      "hash": "1f4b4023b19108eeb3e27b25b47beea1"
     },
     "samsung": {
       "title": "Samsung",
