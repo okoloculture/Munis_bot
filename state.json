@@ -19,7 +19,7 @@
       "message_ids": [
         3
       ],
-      "hash": "1f42499e19225ec7911e92e8de9a0550"
+      "hash": "086af15b11e35e193d2b217dd1f1abc4"
     },
     "huawei": {
       "title": "Huawei",
@@ -52,7 +52,7 @@
         10,
         11
       ],
-      "hash": "6290d9481e047e22b9bc0eeb48427af5"
+      "hash": "177315e2b412f819d08c86500bf301f5"
     },
     "samsung": {
       "title": "Samsung",
@@ -66,7 +66,7 @@
         18,
         19
       ],
-      "hash": "3fe554bcaa921b2570abc9627afee0cf"
+      "hash": "fb5e7a0006edd454872708977be16f5c"
     },
     "airpods": {
       "title": "AirPods",
