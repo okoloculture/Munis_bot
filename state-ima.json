@@ -19,7 +19,7 @@
       "message_ids": [
         189
       ],
-      "hash": "e7b61beb88592886664cae3718438499"
+      "hash": "99cd5bcc3a6c3fae0065789cc81010f5"
     },
     "huawei": {
       "title": "Huawei",
@@ -52,7 +52,7 @@
         197,
         198
       ],
-      "hash": "46c7a34d301709dcbf29a8e994c76dc9"
+      "hash": "65957bc3427d1ba0c427c3dbfb89ea62"
     },
     "samsung": {
       "title": "Samsung",
@@ -66,14 +66,14 @@
         249,
         250
       ],
-      "hash": "e8d7c8e7c763cc7f5add052531b89805"
+      "hash": "5cfa54817a537ec3c8a0474997b7ac2f"
     },
     "airpods": {
       "title": "AirPods",
       "message_ids": [
         255
       ],
-      "hash": "bf06eb7403a182eb778f1c7afd4b2979"
+      "hash": "22a396fa2f70e7ae772cf3b2c868b856"
     },
     "watch se / s10 / s11 / s12": {
       "title": "Watch SE \\ S10 \\ S11 \\ S12",
@@ -81,14 +81,14 @@
         258,
         259
       ],
-      "hash": "0db8f1a8dfa2333c947b1c35c37a7246"
+      "hash": "741b0fbc458379d48dd9b34dc78bd029"
     },
     "ultra watch": {
       "title": "Ultra Watch",
       "message_ids": [
         261
       ],
-      "hash": "6c7ef442c7282d94f2e9cb51ba8ad404"
+      "hash": "404b3789123dfefbb812965966a5c7e5"
     },
     "iphone 11 / 12": {
       "title": "iPhone 11 \\ 12",
@@ -109,7 +109,7 @@
       "message_ids": [
         271
       ],
-      "hash": "04de3ed866e7ce031f30233ff1ee7506"
+      "hash": "7573dcf0cd376768669a05bb0ed1cc41"
     },
     "iphone 15": {
       "title": "iPhone 15",
@@ -117,7 +117,7 @@
         272,
         273
       ],
-      "hash": "0756d4c85e09d8713c158009fcf8b843"
+      "hash": "0d26dd3bab28602fb1af2055dde9c7f5"
     },
     "iphone 16e / 16": {
       "title": "iPhone 16e \\ 16",
@@ -196,7 +196,7 @@
         285,
         286
       ],
-      "hash": "af188061b6c419441295ad39caa0839a"
+      "hash": "69e1d6c199e0610d057ac6e9e42294b3"
     },
     "ipad pro": {
       "title": "iPad Pro",
@@ -204,28 +204,28 @@
         287,
         288
       ],
-      "hash": "802f3cb49e18691cb4eea561bcb51231"
+      "hash": "9ff5d1abb3605e786f1bd851e0be3203"
     },
     "ipad mini / 10 / 11": {
       "title": "iPad Mini \\ 10 \\ 11",
       "message_ids": [
         289
       ],
-      "hash": "416c6367c41b8de64ceb0d3cb6abe7e0"
+      "hash": "e3dcd024ff8fd34f06966995d99c7118"
     },
     "macbook neo / air": {
       "title": "MacBook Neo \\ Air",
       "message_ids": [
         290
       ],
-      "hash": "448f40f97e1c6b350118f2362b885529"
+      "hash": "3df332a01b83c079a82fe1cd1f242ca3"
     },
     "macbook pro": {
       "title": "MacBook Pro",
       "message_ids": [
         291
       ],
-      "hash": "511f5bbaa25351fd34e802c9cd5305cb"
+      "hash": "40f4efeadf61e2015608930ed63d0316"
     }
   }
 }
