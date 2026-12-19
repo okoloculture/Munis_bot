@@ -40,14 +40,14 @@
       "message_ids": [
         8
       ],
-      "hash": "a9459f8cfc64af926a42b776e8ffde71"
+      "hash": "28c3a916c43d69f9f65de1a38245233d"
     },
     "huawei": {
       "title": "Huawei",
       "message_ids": [
         9
       ],
-      "hash": "5af4773bd421b6d6f6f2edd7f492125c"
+      "hash": "28f1d95cf7211b1b90535e91e3d0577a"
     },
     "oneplus": {
       "title": "OnePlus",
@@ -75,21 +75,21 @@
       "message_ids": [
         13
       ],
-      "hash": "c7726409304cf8150d06e6046820c25d"
+      "hash": "c248221ed4f613f3545dbdafee9fb2c5"
     },
     "samsung galaxy a": {
       "title": "Samsung Galaxy A",
       "message_ids": [
         14
       ],
-      "hash": "c120f54e1afb552152582171b35c9b43"
+      "hash": "9d1fb9e98c67767906d8483f8aee1565"
     },
     "samsung galaxy z": {
       "title": "Samsung Galaxy Z",
       "message_ids": [
         15
       ],
-      "hash": "98e45ab051fc5a5d4083519f1c0a04d8"
+      "hash": "cb45b631e7c95ce0f97d5cb611e5dd23"
     },
     "samsung galaxy tab": {
       "title": "Samsung Galaxy Tab",
@@ -117,7 +117,7 @@
       "message_ids": [
         19
       ],
-      "hash": "b177ced975d852bbe028235198b543d6"
+      "hash": "ba1a2d6d7146814e66e1592b058c3207"
     },
     "watch se / s10 / s11 / s12": {
       "title": "Watch SE \\ S10 \\ S11 \\ S12",
@@ -208,7 +208,7 @@
       "message_ids": [
         32
       ],
-      "hash": "a0beda31df8205137639ad2ec1ee892a"
+      "hash": "3bb4e3dceb6334bf937507e88f7e4a85"
     },
     "ipad pro": {
       "title": "iPad Pro",
