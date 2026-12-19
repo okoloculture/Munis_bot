@@ -54,7 +54,7 @@
       "message_ids": [
         10
       ],
-      "hash": "7c3f659f1e4cc04f1a0a785d731955c8"
+      "hash": "d32bdbb42ae32239953e9a88a9903679"
     },
     "realme": {
       "title": "Realme",
@@ -68,21 +68,21 @@
       "message_ids": [
         12
       ],
-      "hash": "d12152ccb879ecdf973ae6c6228ae4e3"
+      "hash": "3a40d3c10bdcc154db21beb36663de68"
     },
     "samsung galaxy s": {
       "title": "Samsung Galaxy S",
       "message_ids": [
         13
       ],
-      "hash": "1fdc5cacbe75d334268e07a6fd359557"
+      "hash": "c7726409304cf8150d06e6046820c25d"
     },
     "samsung galaxy a": {
       "title": "Samsung Galaxy A",
       "message_ids": [
         14
       ],
-      "hash": "48b841643e4863c380e4b046756c8891"
+      "hash": "c120f54e1afb552152582171b35c9b43"
     },
     "samsung galaxy z": {
       "title": "Samsung Galaxy Z",
@@ -96,7 +96,7 @@
       "message_ids": [
         16
       ],
-      "hash": "f581882b36ec5dd40609242f2c5adac2"
+      "hash": "5a7f568a284e5deee2752d6966c416b4"
     },
     "samsung galaxy watch": {
       "title": "Samsung Galaxy Watch",
@@ -208,14 +208,14 @@
       "message_ids": [
         32
       ],
-      "hash": "e24078c8eec4d5ed6e358e489f45703a"
+      "hash": "a0beda31df8205137639ad2ec1ee892a"
     },
     "ipad pro": {
       "title": "iPad Pro",
       "message_ids": [
         33
       ],
-      "hash": "06dde9b9c220331b88e4cc586d5e2e6f"
+      "hash": "5cd5eebab8b67a76e70803103a347989"
     },
     "ipad mini / 10 / 11": {
       "title": "iPad Mini \\ 10 \\ 11",
