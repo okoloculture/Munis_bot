@@ -19,7 +19,7 @@
       "message_ids": [
         189
       ],
-      "hash": "5501bf935dde0ac01104c257119ee779"
+      "hash": "c7f99bad8084fc3a3e83ca10408bca65"
     },
     "huawei": {
       "title": "Huawei",
@@ -41,7 +41,7 @@
       "message_ids": [
         193
       ],
-      "hash": "c1df19edf4ab7277f4b7e4b7dfc048a5"
+      "hash": "24fef87e19089d2fdf825fcab4365ce0"
     },
     "xiaomi": {
       "title": "Xiaomi",
@@ -66,14 +66,14 @@
         249,
         250
       ],
-      "hash": "3ac1193954f94211af95c993dea0d842"
+      "hash": "52cb501e762eb609f975d9970eb94d89"
     },
     "airpods": {
       "title": "AirPods",
       "message_ids": [
         255
       ],
-      "hash": "632dac0b05f10110cb9c15432601e92b"
+      "hash": "46ff25f14d615dd296fc86dbfc11e49a"
     },
     "watch se / s10 / s11 / s12": {
       "title": "Watch SE \\ S10 \\ S11 \\ S12",

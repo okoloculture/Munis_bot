@@ -40,7 +40,7 @@
       "message_ids": [
         8
       ],
-      "hash": "c3ce0cffcc9edb41bf1033cdbc0144e6"
+      "hash": "c70d66945c37c9ff4f455514fbbac9b6"
     },
     "huawei": {
       "title": "Huawei",
@@ -61,7 +61,7 @@
       "message_ids": [
         11
       ],
-      "hash": "09ee28d511b51e63ea888a6f6d39b368"
+      "hash": "f161373b960076b08afb46379d454997"
     },
     "xiaomi": {
       "title": "Xiaomi",
@@ -75,7 +75,7 @@
       "message_ids": [
         13
       ],
-      "hash": "9186e757819b60e751a317c13a0ef995"
+      "hash": "c3df458203fb7958448e9a5278acb2ed"
     },
     "samsung galaxy a": {
       "title": "Samsung Galaxy A",
@@ -117,7 +117,7 @@
       "message_ids": [
         19
       ],
-      "hash": "64acbd03696c51f9581900bf28d5ec56"
+      "hash": "1121ff66b0446fd1e7e0df93b5da4f32"
     },
     "watch se / s10 / s11 / s12": {
       "title": "Watch SE \\ S10 \\ S11 \\ S12",

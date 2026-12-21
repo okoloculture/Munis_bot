@@ -19,7 +19,7 @@
       "message_ids": [
         3
       ],
-      "hash": "a9e572e3469f2da7f89e1b5e879e3458"
+      "hash": "76514c4120dcd964288351d752b66627"
     },
     "huawei": {
       "title": "Huawei",
@@ -40,7 +40,7 @@
       "message_ids": [
         6
       ],
-      "hash": "8546a5d2df3ec3797a107a355921a2a1"
+      "hash": "9641dba099af667a8a7a1c46653d1282"
     },
     "xiaomi": {
       "title": "Xiaomi",
@@ -65,14 +65,14 @@
         18,
         19
       ],
-      "hash": "74d47eec13c6046f7fbf6ef653501cc4"
+      "hash": "e5d47fad9201ca05e82b351712cbbc9c"
     },
     "airpods": {
       "title": "AirPods",
       "message_ids": [
         20
       ],
-      "hash": "64acb7e16b84676432a68ede956f4564"
+      "hash": "83941681974302ebedad28e8e1cc3ff7"
     },
     "ultra watch": {
       "title": "Ultra Watch",
