@@ -40,7 +40,7 @@
       "message_ids": [
         8
       ],
-      "hash": "c3201f10544d698a092c18a4417b43e6"
+      "hash": "c3ce0cffcc9edb41bf1033cdbc0144e6"
     },
     "huawei": {
       "title": "Huawei",
@@ -68,7 +68,7 @@
       "message_ids": [
         12
       ],
-      "hash": "437ef528fd0a57577bc9b39839e9ce84"
+      "hash": "943b004f1c3c134530bf4e2bea4ddc7a"
     },
     "samsung galaxy s": {
       "title": "Samsung Galaxy S",
@@ -82,7 +82,7 @@
       "message_ids": [
         14
       ],
-      "hash": "9ab50c2985b82132a645fa1f7f3ba24d"
+      "hash": "b827ab41bda595a476302dc610f82717"
     },
     "samsung galaxy z": {
       "title": "Samsung Galaxy Z",
@@ -201,7 +201,7 @@
       "message_ids": [
         31
       ],
-      "hash": "b14bb73f9a8bb82ae9cb4da76b957237"
+      "hash": "62ef765232642328e55dcd4705ca2621"
     },
     "ipad air": {
       "title": "iPad Air",
