@@ -65,7 +65,7 @@
         18,
         19
       ],
-      "hash": "2e8f516af4acd8dd81559cf2e9c99533"
+      "hash": "1ed2bbb5cbe632871c86628ee05a6b11"
     },
     "airpods": {
       "title": "AirPods",
@@ -108,21 +108,21 @@
         27,
         28
       ],
-      "hash": "e449307e85361a20b7042c13071b399f"
+      "hash": "81b20b1c4f9d463d0fc00a18defe4134"
     },
     "iphone 16e / 16": {
       "title": "iPhone 16e \\ 16",
       "message_ids": [
         29
       ],
-      "hash": "639d1ca94b37f837166a020d88650807"
+      "hash": "b31d9d2803a78b3de4a1840c49730e64"
     },
     "iphone 16 plus": {
       "title": "iPhone 16 Plus",
       "message_ids": [
         30
       ],
-      "hash": "2d3be1c622995a67d3beacd0030766c1"
+      "hash": "5859e1511e8d4edb0224c45a7c03ef11"
     },
     "iphone 16 pro": {
       "title": "iPhone 16 Pro",
@@ -136,28 +136,28 @@
       "message_ids": [
         32
       ],
-      "hash": "67a813eb9e3711538804687993f2d228"
+      "hash": "d927f926a98dc23c5d7eeeef5bf4081d"
     },
     "iphone 17e / 17": {
       "title": "iPhone 17e \\ 17",
       "message_ids": [
         33
       ],
-      "hash": "532f218d0b4046560b109a232a86e9a1"
+      "hash": "bfae9cc9dafe28da3151442472ea47ac"
     },
     "iphone 17 air": {
       "title": "iPhone 17 Air",
       "message_ids": [
         34
       ],
-      "hash": "e13fe3c5c1bd1f03993098b2956eadcd"
+      "hash": "91047cf10655d728a8c48d71d551ac4b"
     },
     "iphone 17 pro": {
       "title": "iPhone 17 Pro",
       "message_ids": [
         35
       ],
-      "hash": "2b3e3a067cc1af1ebe110012f116c11d"
+      "hash": "d8e524a7caecfc51d8bce7c99f98a196"
     },
     "iphone 17 pro max": {
       "title": "iPhone 17 Pro Max",
@@ -165,7 +165,7 @@
         36,
         37
       ],
-      "hash": "55363d2c9f57e1d485af2d3840e480c5"
+      "hash": "4fefcdc2d282893ac32a26542530cce7"
     },
     "ipad air": {
       "title": "iPad Air",
@@ -188,7 +188,7 @@
       "message_ids": [
         42
       ],
-      "hash": "bfd993a1e02c38d335bd7c4df48a3c0a"
+      "hash": "3942076cc4bcc462ce26a9ccf58f7174"
     },
     "macbook neo / air": {
       "title": "MacBook Neo \\ Air",
@@ -217,14 +217,14 @@
       "message_ids": [
         69
       ],
-      "hash": "289248e2411edfee9d39a0f730938228"
+      "hash": "3002664d5bda8d93e805f5e3b0331a93"
     },
     "iphone 18 pro max": {
       "title": "iPhone 18 Pro Max",
       "message_ids": [
         70
       ],
-      "hash": "20ba2d135c4abc9d10c87d3188a83111"
+      "hash": "d8fd2f90c628e54c0ebf4333ac5f19ca"
     }
   }
 }
