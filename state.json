@@ -12,14 +12,14 @@
       "message_ids": [
         2
       ],
-      "hash": "3e1e701d834417e02619dbe692ffddb2"
+      "hash": "66285ec65b6c3c858e4a2d0b33778327"
     },
     "honor": {
       "title": "Honor",
       "message_ids": [
         3
       ],
-      "hash": "38472db229982fbc43df11beb3fcd0b1"
+      "hash": "fe0bd3d3936f15542d5369004914a244"
     },
     "huawei": {
       "title": "Huawei",
@@ -51,7 +51,7 @@
         10,
         11
       ],
-      "hash": "0c688c51b29ca1469a0a6c504b711062"
+      "hash": "b62809ec90b01e15ddbe630fda462418"
     },
     "samsung": {
       "title": "Samsung",
@@ -65,7 +65,7 @@
         18,
         19
       ],
-      "hash": "695d180ba483a499903431e95e3ba9fd"
+      "hash": "fd0c82d54714124e143f448a04152747"
     },
     "airpods": {
       "title": "AirPods",

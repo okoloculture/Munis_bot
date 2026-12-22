@@ -33,14 +33,14 @@
       "message_ids": [
         7
       ],
-      "hash": "4875478f80b18cc3e2a58e54ac5f8489"
+      "hash": "c72ccdcd05c76e3fbc86120c54ba8fa3"
     },
     "honor": {
       "title": "Honor",
       "message_ids": [
         8
       ],
-      "hash": "b2e68a88af8f98bdf3f448ea78b2cb04"
+      "hash": "78ab64c8ce5817525038a95d1ea9b4ce"
     },
     "huawei": {
       "title": "Huawei",
@@ -68,14 +68,14 @@
       "message_ids": [
         12
       ],
-      "hash": "94d71542bcd7180a2aa596c1e87c7210"
+      "hash": "005ba7f78e8b4e95149234264e79a781"
     },
     "samsung galaxy s": {
       "title": "Samsung Galaxy S",
       "message_ids": [
         13
       ],
-      "hash": "67c59ed85dfc242aac269f21b9a4bec4"
+      "hash": "90b29647d8c4d074ab7bdfdb4d36b0f2"
     },
     "samsung galaxy a": {
       "title": "Samsung Galaxy A",
@@ -96,7 +96,7 @@
       "message_ids": [
         16
       ],
-      "hash": "5a7f568a284e5deee2752d6966c416b4"
+      "hash": "7e5916eb837a6bfdb1d5aceff81652b7"
     },
     "samsung galaxy watch": {
       "title": "Samsung Galaxy Watch",
