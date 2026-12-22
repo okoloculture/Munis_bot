@@ -19,7 +19,7 @@
       "message_ids": [
         189
       ],
-      "hash": "7d8d472c9abbcac5ae924e2d5f04f56f"
+      "hash": "8c3877fe044ec08c0a56b497b7c2de12"
     },
     "huawei": {
       "title": "Huawei",
@@ -52,7 +52,7 @@
         197,
         198
       ],
-      "hash": "6155997449c05ed6351ff63e194e5d01"
+      "hash": "9d7ea111b139df61b90ad871ac2279bd"
     },
     "samsung": {
       "title": "Samsung",
@@ -73,7 +73,7 @@
       "message_ids": [
         255
       ],
-      "hash": "ffe2c411744e0f7cc3c309b68f6fe34b"
+      "hash": "e5a7357ff3c849d0dc87edc463f62543"
     },
     "watch se / s10 / s11 / s12": {
       "title": "Watch SE \\ S10 \\ S11 \\ S12",
@@ -211,7 +211,7 @@
       "message_ids": [
         289
       ],
-      "hash": "f6a645f04d8ebbee76545a345cad70ce"
+      "hash": "4988d81674c8cc00fa55f6ebef2a0bb6"
     },
     "macbook neo / air": {
       "title": "MacBook Neo \\ Air",
