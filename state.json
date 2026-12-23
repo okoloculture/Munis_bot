@@ -19,7 +19,7 @@
       "message_ids": [
         3
       ],
-      "hash": "acc3007d90b9fd388d023b2234a4602d"
+      "hash": "c31e151086eca21fe1f9bd5036e38f8f"
     },
     "huawei": {
       "title": "Huawei",
@@ -51,7 +51,7 @@
         10,
         11
       ],
-      "hash": "c9b7c28b67aebaa3f6b559b91daa9d21"
+      "hash": "8d9a17ff6aaf348b3e644619efb6647a"
     },
     "samsung": {
       "title": "Samsung",
@@ -72,7 +72,7 @@
       "message_ids": [
         20
       ],
-      "hash": "d08db9f3a7469f0e91f2a9f648d731e2"
+      "hash": "6b395de4826b463b9a2441c3bc8ca189"
     },
     "ultra watch": {
       "title": "Ultra Watch",
