@@ -40,14 +40,14 @@
       "message_ids": [
         8
       ],
-      "hash": "de29ed57802035e0abe121938f457e9a"
+      "hash": "dfa6888453b08e78ad400cf6b8939fe5"
     },
     "huawei": {
       "title": "Huawei",
       "message_ids": [
         9
       ],
-      "hash": "f2b49712652c45777edcbbad49a095d3"
+      "hash": "8c1702e95625ea0d282aa7399b1f1a75"
     },
     "oneplus": {
       "title": "OnePlus",
@@ -61,7 +61,7 @@
       "message_ids": [
         11
       ],
-      "hash": "d8de794743837178541806e599c28549"
+      "hash": "3912f38d3d48894fa14abc9183ba3db4"
     },
     "xiaomi": {
       "title": "Xiaomi",
@@ -75,21 +75,21 @@
       "message_ids": [
         13
       ],
-      "hash": "1dec17ce33a08addae09fc8f5c85a3a9"
+      "hash": "5049ef4d5456fe7e1ed2db976f0be41a"
     },
     "samsung galaxy a": {
       "title": "Samsung Galaxy A",
       "message_ids": [
         14
       ],
-      "hash": "4eb19ff68e3e98023a8dbf09fcd975d2"
+      "hash": "25c8e892a3b477a3e67f50e6ae9fc439"
     },
     "samsung galaxy z": {
       "title": "Samsung Galaxy Z",
       "message_ids": [
         15
       ],
-      "hash": "3c0a207e5f163b366049db28197db94c"
+      "hash": "3a77566d4fb8c157f386a97f92f3f2e2"
     },
     "samsung galaxy tab": {
       "title": "Samsung Galaxy Tab",
@@ -103,14 +103,14 @@
       "message_ids": [
         17
       ],
-      "hash": "b04bf72917e9e1bd82abbfc3433ed8fb"
+      "hash": "f61f778dca29d86591c315f440492e19"
     },
     "samsung galaxy buds": {
       "title": "Samsung Galaxy Buds",
       "message_ids": [
         18
       ],
-      "hash": "24939fc2af9ab3d543341e74cbff871e"
+      "hash": "cca587befa766ec72ee57a79836dfdaf"
     },
     "airpods": {
       "title": "AirPods",
