@@ -51,7 +51,7 @@
         10,
         11
       ],
-      "hash": "9abbc5634329b36e3033dbd8455adc09"
+      "hash": "ab1256ef7f855d83f2627bafecaea606"
     },
     "samsung": {
       "title": "Samsung",
@@ -65,7 +65,7 @@
         18,
         19
       ],
-      "hash": "cce4a330718f1982cf3ac7b9ca08df1d"
+      "hash": "7c36f17f4dd19b038f0839eced12ef1a"
     },
     "airpods": {
       "title": "AirPods",
@@ -217,14 +217,14 @@
       "message_ids": [
         69
       ],
-      "hash": "dbe801fdf3c4a612ec4354247b21d809"
+      "hash": "75388f008c91f6da2300764a398f2f23"
     },
     "iphone 18 pro max": {
       "title": "iPhone 18 Pro Max",
       "message_ids": [
         70
       ],
-      "hash": "0b876ad804b8080349d1d760e3c2dbfe"
+      "hash": "2279674807b1c98effe67f1d1933f085"
     }
   }
 }
