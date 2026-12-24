@@ -40,21 +40,21 @@
       "message_ids": [
         8
       ],
-      "hash": "0eb490110abd4a8489d2c7d1811b18f9"
+      "hash": "47bd79b74e6e3d9888a078a3e903de96"
     },
     "huawei": {
       "title": "Huawei",
       "message_ids": [
         9
       ],
-      "hash": "8c1702e95625ea0d282aa7399b1f1a75"
+      "hash": "da3f5ab10f2faaa0f1bb5deb61952ca7"
     },
     "oneplus": {
       "title": "OnePlus",
       "message_ids": [
         10
       ],
-      "hash": "0faee6c9a6dc7f306b00ccf3ca8fc65a"
+      "hash": "f5b2dd3fa7a0de0daa89843672bc2168"
     },
     "realme": {
       "title": "Realme",
@@ -68,14 +68,14 @@
       "message_ids": [
         12
       ],
-      "hash": "029c388d74e61920c784e4c33ffc2f07"
+      "hash": "8ca5dbc3bbd3e014fb4abb5a3f25f19f"
     },
     "samsung galaxy s": {
       "title": "Samsung Galaxy S",
       "message_ids": [
         13
       ],
-      "hash": "14d5124c579f3c12a80ac0929a83e0b5"
+      "hash": "3863e798bf830f967162cf43b9f5cc4a"
     },
     "samsung galaxy a": {
       "title": "Samsung Galaxy A",
@@ -96,14 +96,14 @@
       "message_ids": [
         16
       ],
-      "hash": "48dd00c7e57f21acd7bbab7818a13d9d"
+      "hash": "b7da2989502ac96b97855ce5b51a19c2"
     },
     "samsung galaxy watch": {
       "title": "Samsung Galaxy Watch",
       "message_ids": [
         17
       ],
-      "hash": "941241e3795f8b7de0dbff05e5bf2db6"
+      "hash": "7fa941827131530a1b6a929fd6c0af39"
     },
     "samsung galaxy buds": {
       "title": "Samsung Galaxy Buds",
