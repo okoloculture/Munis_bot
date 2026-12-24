@@ -75,21 +75,21 @@
       "message_ids": [
         13
       ],
-      "hash": "5049ef4d5456fe7e1ed2db976f0be41a"
+      "hash": "7b48da508d4404f4e6fd94f1595a90f5"
     },
     "samsung galaxy a": {
       "title": "Samsung Galaxy A",
       "message_ids": [
         14
       ],
-      "hash": "25c8e892a3b477a3e67f50e6ae9fc439"
+      "hash": "ecac042b4a31e9dbb995fe910e528325"
     },
     "samsung galaxy z": {
       "title": "Samsung Galaxy Z",
       "message_ids": [
         15
       ],
-      "hash": "3a77566d4fb8c157f386a97f92f3f2e2"
+      "hash": "3a1097a9951520ca3234bd0cbff4f4f6"
     },
     "samsung galaxy tab": {
       "title": "Samsung Galaxy Tab",
@@ -117,21 +117,21 @@
       "message_ids": [
         19
       ],
-      "hash": "ddb611ae297fcf494fa6a37714ff2a2b"
+      "hash": "770e40bbec49aaecd52c7b5299b82644"
     },
     "watch se / s10 / s11 / s12": {
       "title": "Watch SE \\ S10 \\ S11 \\ S12",
       "message_ids": [
         20
       ],
-      "hash": "0d0269bc63786c5de48f7c14708cf666"
+      "hash": "284bd31f46472f566605d09473fd0e04"
     },
     "ultra watch": {
       "title": "Ultra Watch",
       "message_ids": [
         21
       ],
-      "hash": "03c05246e931ee7f058b0707f294de7c"
+      "hash": "69d27ad71e55cf0c6c96f3dcc26ccd24"
     },
     "iphone 16e / 16": {
       "title": "iPhone 16e \\ 16",
@@ -208,7 +208,7 @@
       "message_ids": [
         32
       ],
-      "hash": "a830c90fb40c420f7a429ce62c5629b1"
+      "hash": "17bd6ef50ff879e7a8f965d75166aedf"
     },
     "ipad pro": {
       "title": "iPad Pro",
@@ -222,14 +222,14 @@
       "message_ids": [
         35
       ],
-      "hash": "614227069e11c13db2b60e695111146b"
+      "hash": "f5c815450e77d30d2b32f63f50a9bce2"
     },
     "macbook neo / air": {
       "title": "MacBook Neo \\ Air",
       "message_ids": [
         39
       ],
-      "hash": "94ccd41bb7310a39ae79a09ffe9a459f"
+      "hash": "0660b9deae1e210d59885d91da1e9fc0"
     },
     "macbook pro": {
       "title": "MacBook Pro",
