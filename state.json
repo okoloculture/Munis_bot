@@ -19,21 +19,21 @@
       "message_ids": [
         3
       ],
-      "hash": "2ddf1660b5232a9d04be872d726b19c4"
+      "hash": "5cd3d52c1a8b1f0c79617c3d180c3db9"
     },
     "huawei": {
       "title": "Huawei",
       "message_ids": [
         4
       ],
-      "hash": "6c7e7237e836257aaa576d88cfe2c297"
+      "hash": "6cca83dfd080423f1b0700b6a982a986"
     },
     "oneplus": {
       "title": "OnePlus",
       "message_ids": [
         5
       ],
-      "hash": "f51110115debac995967539ca8afa3a3"
+      "hash": "d9ce0e68388ce66000227abedcbed237"
     },
     "realme": {
       "title": "Realme",
@@ -51,7 +51,7 @@
         10,
         11
       ],
-      "hash": "500161e3c98b0185a74b1217fa33dfef"
+      "hash": "a8757cb31e95ddc229c91ae74c017b0c"
     },
     "samsung": {
       "title": "Samsung",
@@ -65,7 +65,7 @@
         18,
         19
       ],
-      "hash": "fd00bc3368e3997efe5008fbb3930f77"
+      "hash": "1c2dbd1fa28435fdd28fcac7094edcba"
     },
     "airpods": {
       "title": "AirPods",
