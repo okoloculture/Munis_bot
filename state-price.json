@@ -40,7 +40,7 @@
       "message_ids": [
         8
       ],
-      "hash": "93b1451d929a2e2022e3fe3661a79298"
+      "hash": "fec285a4f56d1875a5e0eb16f016ca88"
     },
     "huawei": {
       "title": "Huawei",
@@ -68,21 +68,21 @@
       "message_ids": [
         12
       ],
-      "hash": "d438ac5418ebb5ebb2554a505bfaa14a"
+      "hash": "b6b6d285f1b2d06edcf6611b677afcc3"
     },
     "samsung galaxy s": {
       "title": "Samsung Galaxy S",
       "message_ids": [
         13
       ],
-      "hash": "c8b015c55cef0f56698177f704801938"
+      "hash": "0c2be8c970e9da7e392567476dc5848b"
     },
     "samsung galaxy a": {
       "title": "Samsung Galaxy A",
       "message_ids": [
         14
       ],
-      "hash": "7279abe061ae76a5c1aece5b527a4718"
+      "hash": "3b44e1a0670444d94c1852bf8f6c7c05"
     },
     "samsung galaxy z": {
       "title": "Samsung Galaxy Z",
@@ -229,7 +229,7 @@
       "message_ids": [
         39
       ],
-      "hash": "b04acf0af458194f8b9146ac33ee8403"
+      "hash": "1f7f6fd0e9086abdb1b3438c2ee2e9a7"
     },
     "macbook pro": {
       "title": "MacBook Pro",
