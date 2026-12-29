@@ -12,35 +12,35 @@
       "message_ids": [
         2
       ],
-      "hash": "4771b79dfc8c3dccf346038203d36e0a"
+      "hash": "46003dce72a8baef62b20b7803ddc577"
     },
     "honor": {
       "title": "Honor",
       "message_ids": [
         3
       ],
-      "hash": "8e4e9863dd2e8670f33907d2037ab3fd"
+      "hash": "969e6bd4fa2763d6e7751fd7720ef147"
     },
     "huawei": {
       "title": "Huawei",
       "message_ids": [
         4
       ],
-      "hash": "9bfc56fe96a02544ef23fc1391388149"
+      "hash": "4862e049cbc4399a64aca4af2fa52999"
     },
     "oneplus": {
       "title": "OnePlus",
       "message_ids": [
         5
       ],
-      "hash": "889d0933a3abca7bb52e81291986e8f6"
+      "hash": "414bace1dec8623639940ecde4e4c61b"
     },
     "realme": {
       "title": "Realme",
       "message_ids": [
         6
       ],
-      "hash": "e4ea58ce3b5f560be8d73e71c0da4790"
+      "hash": "4c0d0fda0a73e5bb05c3f4494eff4141"
     },
     "xiaomi": {
       "title": "Xiaomi",
@@ -65,7 +65,7 @@
         18,
         19
       ],
-      "hash": "b5a57db3102dafe9ea1c85444d4788b7"
+      "hash": "0aca54cd1c14e28b856119019b83041a"
     },
     "airpods": {
       "title": "AirPods",
@@ -108,56 +108,56 @@
         27,
         28
       ],
-      "hash": "292dde88b2af6aaf8c6514110de0a5ab"
+      "hash": "6742dd238b2743c1db29004176e42003"
     },
     "iphone 16e / 16": {
       "title": "iPhone 16e \\ 16",
       "message_ids": [
         29
       ],
-      "hash": "fb5003cbbb5b56acbe445466f621c714"
+      "hash": "ad88c4e3368e145a75f793ec45ab69bb"
     },
     "iphone 16 plus": {
       "title": "iPhone 16 Plus",
       "message_ids": [
         30
       ],
-      "hash": "3cc34a941e9cfab386cc1720ca8c05bd"
+      "hash": "cbc95d1b506d9068e058aede72c6b98c"
     },
     "iphone 16 pro": {
       "title": "iPhone 16 Pro",
       "message_ids": [
         31
       ],
-      "hash": "e309e503b63b3f4166bd112a97460021"
+      "hash": "e8c639f5571289118ee38804194fcd98"
     },
     "iphone 16 pro max": {
       "title": "iPhone 16 Pro Max",
       "message_ids": [
         32
       ],
-      "hash": "01f9adabc9292397b7de6e46f505c4e0"
+      "hash": "5f2374d22a9b543c207e91f7f6777bbf"
     },
     "iphone 17e / 17": {
       "title": "iPhone 17e \\ 17",
       "message_ids": [
         33
       ],
-      "hash": "e10510ff3346e07eec1cf965061649da"
+      "hash": "96661a0c741a5264e9ae90f62b8b3275"
     },
     "iphone 17 air": {
       "title": "iPhone 17 Air",
       "message_ids": [
         34
       ],
-      "hash": "7323148edfa0f264937e7b0950bf3d8b"
+      "hash": "1631f327cfe9f776fbb5d697e780b3c8"
     },
     "iphone 17 pro": {
       "title": "iPhone 17 Pro",
       "message_ids": [
         35
       ],
-      "hash": "665fde6789644697fff9d628cdeb8ec9"
+      "hash": "b4327a6877b23656ef15c1c7054a8bc4"
     },
     "iphone 17 pro max": {
       "title": "iPhone 17 Pro Max",
@@ -165,7 +165,7 @@
         36,
         37
       ],
-      "hash": "48bcf09bf1fe92ca31ec6136674d9427"
+      "hash": "4d19411bf7a10a5789d06918437ab9eb"
     },
     "ipad air": {
       "title": "iPad Air",
@@ -181,21 +181,21 @@
         40,
         41
       ],
-      "hash": "e462b52b01e421d57c807e50d0cd49d9"
+      "hash": "2383a765799330d610610e0595375f9e"
     },
     "ipad mini / 10 / 11": {
       "title": "iPad Mini \\ 10 \\ 11",
       "message_ids": [
         42
       ],
-      "hash": "12e6878c45d88037540ccbcf27d1dc5f"
+      "hash": "4e4bcee9a274a776dfb772da16fe5023"
     },
     "macbook neo / air": {
       "title": "MacBook Neo \\ Air",
       "message_ids": [
         43
       ],
-      "hash": "948f1d62fc02f3352c185387a1c376c6"
+      "hash": "1cf7225c9f2a088b1adbf07203703cb3"
     },
     "macbook pro": {
       "title": "MacBook Pro",
@@ -217,14 +217,14 @@
       "message_ids": [
         69
       ],
-      "hash": "0098eae873929585dea90cba2b36aa53"
+      "hash": "60ed7faf1f2dfc302355e7fc833a1be1"
     },
     "iphone 18 pro max": {
       "title": "iPhone 18 Pro Max",
       "message_ids": [
         70
       ],
-      "hash": "b9fa9d7a1648c50036d98ac55e8bdd9e"
+      "hash": "b05b465efc0b56924991b75c0ce0f547"
     }
   }
 }
