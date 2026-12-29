@@ -12,14 +12,14 @@
       "message_ids": [
         2
       ],
-      "hash": "3ba90a86f1d0122af9e7c7566b48cd53"
+      "hash": "4771b79dfc8c3dccf346038203d36e0a"
     },
     "honor": {
       "title": "Honor",
       "message_ids": [
         3
       ],
-      "hash": "e7a1b641e7910472b650442ac6ca0330"
+      "hash": "8e4e9863dd2e8670f33907d2037ab3fd"
     },
     "huawei": {
       "title": "Huawei",
@@ -33,14 +33,14 @@
       "message_ids": [
         5
       ],
-      "hash": "abc99477d7fa7a1b9251c1ada9336634"
+      "hash": "889d0933a3abca7bb52e81291986e8f6"
     },
     "realme": {
       "title": "Realme",
       "message_ids": [
         6
       ],
-      "hash": "10cef7870b5eaa7bed7dd8b40723cede"
+      "hash": "e4ea58ce3b5f560be8d73e71c0da4790"
     },
     "xiaomi": {
       "title": "Xiaomi",
@@ -51,7 +51,7 @@
         10,
         11
       ],
-      "hash": "b258f5b6ae84310d0acef2d464ff9ede"
+      "hash": "7ce80b83cf0107958a18ddfe1b39fa64"
     },
     "samsung": {
       "title": "Samsung",
@@ -65,7 +65,7 @@
         18,
         19
       ],
-      "hash": "af65018009e31255c35b2f99c0b37a09"
+      "hash": "b5a57db3102dafe9ea1c85444d4788b7"
     },
     "airpods": {
       "title": "AirPods",
