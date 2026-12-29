@@ -40,7 +40,7 @@
       "message_ids": [
         8
       ],
-      "hash": "247ceec34ddc89a627a9b719ec569587"
+      "hash": "0b73fe7e9f3b8fbd7d240bb8b4c84fe6"
     },
     "huawei": {
       "title": "Huawei",
@@ -68,7 +68,7 @@
       "message_ids": [
         12
       ],
-      "hash": "e62693c312031891137ba074868aa716"
+      "hash": "9595727a3954598dcefe74d6cfc44a4c"
     },
     "samsung galaxy s": {
       "title": "Samsung Galaxy S",
@@ -89,7 +89,7 @@
       "message_ids": [
         15
       ],
-      "hash": "17925950db17c309c23ad2a6b8b4cafc"
+      "hash": "6f061e64c42cd5b4283b31135d57a3b0"
     },
     "samsung galaxy tab": {
       "title": "Samsung Galaxy Tab",
@@ -208,7 +208,7 @@
       "message_ids": [
         32
       ],
-      "hash": "6d100518a1a6eb680c19252ee985999c"
+      "hash": "74a221ccf1a8c861d770bae4a176ca52"
     },
     "ipad pro": {
       "title": "iPad Pro",
@@ -222,7 +222,7 @@
       "message_ids": [
         35
       ],
-      "hash": "afa619bb75ccd8a01b86c96e43e8b0f6"
+      "hash": "bf26fb30ead5928c329e94fd801ba223"
     },
     "macbook neo / air": {
       "title": "MacBook Neo \\ Air",
