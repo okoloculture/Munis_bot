@@ -51,7 +51,7 @@
         10,
         11
       ],
-      "hash": "332ad3bd1235a22476258d72a15b15d0"
+      "hash": "68ab3d82a73c3b4d370be516337ae7ae"
     },
     "samsung": {
       "title": "Samsung",
@@ -72,7 +72,7 @@
       "message_ids": [
         20
       ],
-      "hash": "3cc2877c64a7b2acf52b89cf881857f0"
+      "hash": "e78f3c9e479332f74a9e9cfcfa245416"
     },
     "ultra watch": {
       "title": "Ultra Watch",
@@ -217,14 +217,14 @@
       "message_ids": [
         69
       ],
-      "hash": "876560478a003d27c1d14d35c007577f"
+      "hash": "e99ece67935ec50e96f8f5dce01b9350"
     },
     "iphone 18 pro max": {
       "title": "iPhone 18 Pro Max",
       "message_ids": [
         70
       ],
-      "hash": "fce7dbb3eb14f5394821cff0a2e6f346"
+      "hash": "ac31d0615a3c394be3d7e0086af8a5e8"
     }
   }
 }
